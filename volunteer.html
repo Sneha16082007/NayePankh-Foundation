@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Volunteer | NayePankh Foundation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            NayePankh
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<section class="volunteer-section">
+
+    <h1>Become a Volunteer</h1>
+
+    <p>
+        Join our mission and create positive impact.
+    </p>
+
+    <form id="volunteerForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Full Name"
+            required>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email Address"
+            required>
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Phone Number"
+            required>
+
+        <select id="interest">
+
+            <option value="">
+                Select Area
+            </option>
+
+            <option>
+                Education
+            </option>
+
+            <option>
+                Healthcare
+            </option>
+
+            <option>
+                Environment
+            </option>
+
+            <option>
+                Women Empowerment
+            </option>
+
+        </select>
+
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Why do you want to volunteer?">
+        </textarea>
+
+        <button
+            type="submit"
+            class="btn">
+            Register
+        </button>
+
+    </form>
+
+</section>
+
+<section class="dashboard">
+
+    <h2>
+        Registered Volunteers
+    </h2>
+
+    <div id="volunteerList">
+    </div>
+
+</section>
+
+<script src="js/volunteer.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:1000,
+once:true
+});
+</script>
+</body>
+</html>
